@@ -53,6 +53,7 @@ Go to the [Developer Portal](https://developer.twitter.com/en/portal/dashboard) 
 
 #### **How to apply for elevated access:** 
 Go to the [elevated access page](https://developer.twitter.com/en/portal/products/elevated) and follow the instructions.
+Note: This will not be an automated process so a real person will be checking this so the process may take some time to complete. Therefore it is recommended you make an account 1 week before wanting to use this to prevent [authorization issues](https://developer.twitter.com/en/support/twitter-api/error-troubleshooting) such as: Error401 (unauthorized) and Error403 (forbidden)
 
 ### **Useful pages:**
 | Page Name | Description |
