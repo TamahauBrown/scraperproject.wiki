@@ -45,13 +45,13 @@ Currently only the top posts feature is working for a basic application to test 
 ### Prerequisite information:
 In order to use this API you need to ensure you have a Twitter developer with elevated access.
 
-#### How to sign up and create a developer account:
+#### *How to sign up and create a developer account:*
 Go to the [Developer Portal](https://developer.twitter.com/en/portal/dashboard) and log in with your Twitter account and follow the instructions to create a developer account. Once you are signed in with an account the page should look similar to figure 2
 
 ![image](https://user-images.githubusercontent.com/48704237/173160675-1644fdf4-06d7-4a8a-b459-5e97da584165.png)
 > Figure 2: Twitter developer portal
 
-#### How to apply for elevated access: 
+#### *How to apply for elevated access:* 
 
 ### **Useful pages:**
 | Page Name | Description |
