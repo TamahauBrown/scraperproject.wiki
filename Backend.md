@@ -52,6 +52,7 @@ Go to the [Developer Portal](https://developer.twitter.com/en/portal/dashboard) 
 > Figure 2: Twitter developer portal
 
 #### **How to apply for elevated access:** 
+Go to the [elevated access page](https://developer.twitter.com/en/portal/products/elevated)
 
 ### **Useful pages:**
 | Page Name | Description |
