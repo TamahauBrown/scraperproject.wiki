@@ -25,7 +25,7 @@ The backend primarily relies on three platforms to extract information: Reddit, 
 ### **How to use the API:**
 The Reddit API is able to gather the data provided by the user which provides the name of the subreddit they wish to access and how they wish to filter their information, an example of this is: Top posts filter (See figure 1).
 
-![alt text](ffxiv_subreddit.png)
+![alt text](https://github.com/TamahauBrown/scraperproject/blob/main/Scrapers/ffxiv_subreddit.png)
 > Figure 1: Where to find filters on Reddit for top posts
 
 Currently only the top posts feature is working for a basic application to test connection where it will turn the information into a Pandas dataframe and write the information to a csv file called 'TopPosts.csv'. This will allow the Front end team to be able to grab the dataframe and use the information for graphing purposes or display the information to the user.
